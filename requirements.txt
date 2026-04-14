@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+python-multipart
+pandas
+PyPDF2
+python-docx
+aiofiles
+jinja2
+email-validator
